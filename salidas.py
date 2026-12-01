@@ -1,0 +1,6 @@
+print(4)
+print(3.14)
+print(4 + 5)
+print("Hola mundo ", end="")
+print("de la ", end= "")
+print("programacion.")
